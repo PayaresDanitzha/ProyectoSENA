@@ -31,3 +31,16 @@ Algoritmo Ejercicio_2
                 posicion = i
             FinSi
         FinPara
+        Si encontrado Entonces
+            Escribir " El número ", elemento_buscar, " existe  Se encuentra en la posición: ", posicion
+        Sino
+            Escribir "El número ", elemento_buscar, " no existe en el vector."
+        FinSi
+        Escribir ""
+        Escribir "¿Desea buscar otro número? (S/N):"
+        Leer respuesta
+        Escribir ""
+    Hasta Que respuesta = "N" O respuesta = "n"
+    Escribir "Programa terminado "
+FinAlgoritmo
+
