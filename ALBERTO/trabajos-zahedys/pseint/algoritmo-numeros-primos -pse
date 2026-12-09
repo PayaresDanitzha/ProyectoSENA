@@ -1,0 +1,16 @@
+Algoritmo sin_titulo
+	Escribir "digite un numero"
+	leer num
+	A = 1
+	mientras A < num Hacer
+		si num mod A = 0 Entonces
+			suma = suma + 1 
+		FinSi
+		A = A + 1
+	FinMientras
+	si num = suma Entonces
+		Escribir  "el numero es perfecto"
+	SiNo
+		" el numero no es perfecto " 
+	FinSi
+FinAlgoritmo

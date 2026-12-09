@@ -1,0 +1,204 @@
+================================================================================
+GUÍA COMPLETA DE LOS 10 LENGUAJES DE PROGRAMACIÓN MÁS IMPORTANTES
+================================================================================
+
+INTRODUCCIÓN
+Los lenguajes de programación son las herramientas que permiten a los humanos 
+dar instrucciones a las computadoras. A lo largo de las décadas han surgido 
+cientos de ellos, pero actualmente un grupo selecto domina la industria 
+tecnológica mundial. A continuación, se detallan los 10 lenguajes más 
+relevantes, su historia, su enfoque principal y su impacto actual.
+
+--------------------------------------------------------------------------------
+1. C
+--------------------------------------------------------------------------------
+- Año de creación: 1972
+- Creador: Dennis Ritchie (Laboratorios Bell)
+- Nivel de abstracción: Bajo / Medio nivel
+- Forma de ejecución: Compilado
+- Popularidad actual: Muy alta en sistemas embebidos y hardware (Top 5 histórico)
+
+¿A qué se inclina más?
+Se especializa en el desarrollo de sistemas operativos, controladores de 
+hardware (drivers), sistemas embebidos (electrodomésticos, autos, sensores) 
+y software donde cada byte de memoria cuenta.
+
+Datos muy relevantes:
+* Es considerado el "padre" de la programación moderna.
+* Los núcleos de Windows, Linux y macOS están escritos en gran parte en C.
+* La mayoría de los lenguajes modernos (como C++, Java, C#, Python y Go) 
+  tomaron su sintaxis o fueron construidos originalmente usando C.
+* Ofrece acceso directo a la memoria física mediante punteros, lo que le da 
+  una velocidad insuperable, aunque exige mucha disciplina al programador.
+
+--------------------------------------------------------------------------------
+2. C++
+--------------------------------------------------------------------------------
+- Año de creación: 1983
+- Creador: Bjarne Stroustrup
+- Nivel de abstracción: Medio / Alto nivel con control de hardware
+- Forma de ejecución: Compilado
+- Popularidad actual: Alta en industrias de alto rendimiento (Top 3-4 global)
+
+¿A qué se inclina más?
+Se inclina hacia el desarrollo de videojuegos de gran presupuesto (AAA), 
+motores gráficos (como Unreal Engine), navegadores web, software financiero 
+de alta frecuencia y simulaciones científicas.
+
+Datos muy relevantes:
+* Nació como una extensión de C para añadir programación orientada a objetos.
+* Permite controlar la memoria manualmente, logrando un rendimiento extremo 
+  indispensable cuando se necesitan procesar gráficos en tiempo real.
+* Gran parte del motor interno de Google Chrome, Adobe Photoshop y sistemas 
+  aeroespaciales están construidos en C++.
+* Tiene una curva de aprendizaje exigente, pero sigue siendo irremplazable 
+  en industrias donde el rendimiento lo es todo.
+
+--------------------------------------------------------------------------------
+3. PYTHON
+--------------------------------------------------------------------------------
+- Año de creación: 1991
+- Creador: Guido van Rossum
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Interpretado
+- Popularidad actual: #1 a nivel mundial (líder en índices como TIOBE)
+
+¿A qué se inclina más?
+Domina por completo la inteligencia artificial, el aprendizaje automático 
+(Machine Learning), la ciencia de datos, la automatización de tareas, 
+la ciberseguridad y el desarrollo web backend.
+
+Datos muy relevantes:
+* Es el lenguaje más popular del mundo en la actualidad y el favorito para 
+  principiantes por su sintaxis limpia, que se lee casi como inglés natural.
+* Su gigantesco ecosistema de librerías (TensorFlow, PyTorch, Pandas, NumPy) 
+  lo convirtió en el estándar absoluto de la revolución de la IA.
+* Aunque es más lento que C o C++ en ejecución pura, compensa delegando 
+  cálculos pesados a módulos escritos en C por debajo.
+* Es usado intensivamente por Google, Netflix, Spotify, NASA y OpenAI.
+
+--------------------------------------------------------------------------------
+4. JAVA
+--------------------------------------------------------------------------------
+- Año de creación: 1995
+- Creador: James Gosling (Sun Microsystems, hoy propiedad de Oracle)
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Compilado a bytecode e interpretado por la JVM
+- Popularidad actual: Muy alta en el sector corporativo (Top 4 mundial)
+
+¿A qué se inclina más?
+Se inclina hacia grandes aplicaciones empresariales, sistemas bancarios, 
+comercio electrónico a gran escala, servidores backend robustos y 
+aplicaciones tradicionales de Android.
+
+Datos muy relevantes:
+* Su lema histórico es "Write Once, Run Anywhere" (Escríbelo una vez, 
+  ejecútalo en cualquier lugar), gracias a la Máquina Virtual de Java (JVM).
+* Es famoso por su estabilidad, seguridad y capacidad para mantener sistemas 
+  masivos funcionando durante décadas sin fallos.
+* La gran mayoría de los bancos tradicionales, aseguradoras y sistemas de 
+  gestión empresarial del mundo dependen de Java.
+* Se actualiza cada 6 meses, manteniéndose moderno y competitivo frente a 
+  lenguajes más nuevos.
+
+--------------------------------------------------------------------------------
+5. JAVASCRIPT
+--------------------------------------------------------------------------------
+- Año de creación: 1995
+- Creador: Brendan Eich (Netscape)
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Interpretado / Compilación Just-In-Time (JIT)
+- Popularidad actual: #1 en uso diario entre desarrolladores web
+
+¿A qué se inclina más?
+Es el rey indiscutible del desarrollo web. Sirve tanto para el frontend 
+(todo lo visual e interactivo en el navegador) como para el backend 
+(servidores usando entornos como Node.js).
+
+Datos muy relevantes:
+* Fue diseñado originalmente en tan solo 10 días para dar interactividad 
+  básica a las páginas web de los años 90.
+* Es el único lenguaje de programación que todos los navegadores web 
+  (Chrome, Safari, Firefox, Edge) entienden de forma nativa.
+* Gracias a Node.js, salió del navegador y hoy permite crear servidores, 
+  aplicaciones de escritorio (como Visual Studio Code o Discord) y apps móviles.
+* No tiene ninguna relación directa con Java; su nombre fue una estrategia 
+  de marketing de la época.
+
+--------------------------------------------------------------------------------
+6. C# (C-SHARP)
+--------------------------------------------------------------------------------
+- Año de creación: 2001
+- Creador: Anders Hejlsberg (Microsoft)
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Compilado a lenguaje intermedio (.NET CLR)
+- Popularidad actual: Muy alta en entornos empresariales y videojuegos (Top 5)
+
+¿A qué se inclina más?
+Se inclina hacia el desarrollo empresarial en el ecosistema Microsoft, 
+aplicaciones de escritorio en Windows, servicios web con ASP.NET y 
+desarrollo de videojuegos mediante el motor Unity.
+
+Datos muy relevantes:
+* Nació como la respuesta moderna de Microsoft a Java, evolucionando hasta 
+  convertirse en un lenguaje multiplataforma muy versátil.
+* Es el lenguaje principal de Unity, uno de los motores de videojuegos más 
+  utilizados del mundo para juegos móviles, PC y realidad virtual.
+* Hoy en día es de código abierto y funciona perfectamente tanto en Windows 
+  como en Linux y macOS.
+* Destaca por contar con herramientas de desarrollo de primer nivel como 
+  Visual Studio.7. GO (GOLANG)
+--------------------------------------------------------------------------------
+- Año de creación: 2009
+- Creadores: Robert Griesemer, Rob Pike y Ken Thompson (Google)
+- Nivel de abstracción: Alto nivel con rendimiento cercano a bajo nivel
+- Forma de ejecución: Compilado
+- Popularidad actual: En fuerte crecimiento en infraestructura en la nube
+
+¿A qué se inclina más?
+Se especializa en computación en la nube (Cloud Computing), microservicios, 
+servidores de altísimo tráfico, redes y herramientas DevOps.
+
+Datos muy relevantes:
+* Fue creado dentro de Google para resolver los problemas de lentitud al 
+  compilar grandes proyectos en C++ y manejar millones de peticiones simultáneas.
+* Destaca por su simplicidad intencional: tiene pocas palabras clave y es 
+  muy fácil de aprender en pocos días.
+* Herramientas fundamentales de la nube moderna, como Docker y Kubernetes, 
+  están escritas en Go.
+* Su sistema de concurrencia ("goroutines") permite ejecutar miles de tareas 
+  al mismo tiempo consumiendo muy poca memoria RAM.
+
+--------------------------------------------------------------------------------
+8. RUST
+--------------------------------------------------------------------------------
+- Año de creación: 2010
+- Creador: Graydon Hoare (impulsado inicialmente por Mozilla)
+- Nivel de abstracción: Medio / Alto nivel con control total de memoria
+- Forma de ejecución: Compilado
+- Popularidad actual: El lenguaje más admirado por los programadores
+
+¿A qué se inclina más?
+Se inclina hacia sistemas críticos donde la seguridad y la velocidad son 
+obligatorias: motores de navegadores, sistemas operativos, criptografía, 
+blockchain y software de infraestructura.
+
+Datos muy relevantes:
+* Resuelve el mayor problema histórico de C y C++: los fallos graves de 
+  seguridad de memoria, pero sin necesitar un recolector de basura lento.
+* Durante varios años consecutivos ha sido votado como el lenguaje "más 
+  admirado" en la encuesta anual de Stack Overflow.
+* Tanto Microsoft como el núcleo de Linux y Android han comenzado a adoptar 
+  Rust para reemplazar código antiguo y evitar vulnerabilidades.
+* Su compilador es famoso por ser muy estricto: si el código logra compilar, 
+  es altamente probable que esté libre de errores críticos de memoria.
+
+--------------------------------------------------------------------------------
+9. TYPESCRIPT
+--------------------------------------------------------------------------------
+- Año de creación: 2012
+- Creador: Anders Hejlsberg (Microsoft)
+- Nivel de abstracción: Alto nivel
+
+
+--------------------------------------------------------------------------------

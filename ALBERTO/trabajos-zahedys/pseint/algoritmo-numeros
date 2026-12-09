@@ -1,0 +1,46 @@
+Algoritmo Ejercicio_2
+    
+    Escribir "Ingrese la cantidad de números :"
+    Leer N
+    Dimension vector[N]
+    Para i = 1 Hasta N Con Paso 1 Hacer
+        Escribir "Ingrese el número entero ", i, ":"
+        Leer num
+        j = i - 1
+        Mientras j > 0 Y vector[j] > num Hacer
+            vector[j+1] = vector[j]
+            j = j - 1
+        FinMientras
+        vector[j+1] = num
+    FinPara
+    Escribir ""
+    Escribir "Contenido del vector ordenado para verificación:"
+    Para i = 1 Hasta N Con Paso 1 Hacer
+        Escribir vector[i], " " Sin Saltar
+    FinPara
+    Escribir "" 
+    Escribir ""
+    Repetir
+        Escribir "Ingrese el número que desea buscar en el vector:"
+        Leer elemento_buscar
+        encontrado = Falso
+        posicion = 0
+        Para i = 1 Hasta N Con Paso 1 Hacer
+            Si vector[i] = elemento_buscar Entonces
+                encontrado = Verdadero
+                posicion = i
+            FinSi
+        FinPara
+        Si encontrado Entonces
+            Escribir " El número ", elemento_buscar, " existe  Se encuentra en la posición: ", posicion
+        Sino
+            Escribir "El número ", elemento_buscar, " no existe en el vector."
+        FinSi
+        Escribir ""
+        Escribir "¿Desea buscar otro número? (S/N):"
+        Leer respuesta
+        Escribir ""
+    Hasta Que respuesta = "N" O respuesta = "n"
+    Escribir "Programa terminado "
+FinAlgoritmo
+
