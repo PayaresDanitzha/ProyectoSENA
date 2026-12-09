@@ -32,3 +32,26 @@ Datos muy relevantes:
   una velocidad insuperable, aunque exige mucha disciplina al programador.
 
 --------------------------------------------------------------------------------
+2. C++
+--------------------------------------------------------------------------------
+- Año de creación: 1983
+- Creador: Bjarne Stroustrup
+- Nivel de abstracción: Medio / Alto nivel con control de hardware
+- Forma de ejecución: Compilado
+- Popularidad actual: Alta en industrias de alto rendimiento (Top 3-4 global)
+
+¿A qué se inclina más?
+Se inclina hacia el desarrollo de videojuegos de gran presupuesto (AAA), 
+motores gráficos (como Unreal Engine), navegadores web, software financiero 
+de alta frecuencia y simulaciones científicas.
+
+Datos muy relevantes:
+* Nació como una extensión de C para añadir programación orientada a objetos.
+* Permite controlar la memoria manualmente, logrando un rendimiento extremo 
+  indispensable cuando se necesitan procesar gráficos en tiempo real.
+* Gran parte del motor interno de Google Chrome, Adobe Photoshop y sistemas 
+  aeroespaciales están construidos en C++.
+* Tiene una curva de aprendizaje exigente, pero sigue siendo irremplazable 
+  en industrias donde el rendimiento lo es todo.
+
+--------------------------------------------------------------------------------
