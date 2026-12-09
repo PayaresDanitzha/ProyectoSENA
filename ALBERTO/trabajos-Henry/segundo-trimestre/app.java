@@ -1,5 +1,15 @@
 public class app {
+    public static void main(String[] args){
+        Persona p = new Persona("312312413");
 
+        p.setVih(false);
+        p.setEmail("andres@gmail.com");
+
+        System.out.println("cedula: " + p.getcedula());
+        System.out.println("tiene vih: " + p.getVih());
+        System.out.println("correo" + p.getEmail());
+    }
+    
 }
 class Persona{
     private String cedula;
