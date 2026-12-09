@@ -55,3 +55,50 @@ Datos muy relevantes:
   en industrias donde el rendimiento lo es todo.
 
 --------------------------------------------------------------------------------
+3. PYTHON
+--------------------------------------------------------------------------------
+- Año de creación: 1991
+- Creador: Guido van Rossum
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Interpretado
+- Popularidad actual: #1 a nivel mundial (líder en índices como TIOBE)
+
+¿A qué se inclina más?
+Domina por completo la inteligencia artificial, el aprendizaje automático 
+(Machine Learning), la ciencia de datos, la automatización de tareas, 
+la ciberseguridad y el desarrollo web backend.
+
+Datos muy relevantes:
+* Es el lenguaje más popular del mundo en la actualidad y el favorito para 
+  principiantes por su sintaxis limpia, que se lee casi como inglés natural.
+* Su gigantesco ecosistema de librerías (TensorFlow, PyTorch, Pandas, NumPy) 
+  lo convirtió en el estándar absoluto de la revolución de la IA.
+* Aunque es más lento que C o C++ en ejecución pura, compensa delegando 
+  cálculos pesados a módulos escritos en C por debajo.
+* Es usado intensivamente por Google, Netflix, Spotify, NASA y OpenAI.
+
+--------------------------------------------------------------------------------
+4. JAVA
+--------------------------------------------------------------------------------
+- Año de creación: 1995
+- Creador: James Gosling (Sun Microsystems, hoy propiedad de Oracle)
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Compilado a bytecode e interpretado por la JVM
+- Popularidad actual: Muy alta en el sector corporativo (Top 4 mundial)
+
+¿A qué se inclina más?
+Se inclina hacia grandes aplicaciones empresariales, sistemas bancarios, 
+comercio electrónico a gran escala, servidores backend robustos y 
+aplicaciones tradicionales de Android.
+
+Datos muy relevantes:
+* Su lema histórico es "Write Once, Run Anywhere" (Escríbelo una vez, 
+  ejecútalo en cualquier lugar), gracias a la Máquina Virtual de Java (JVM).
+* Es famoso por su estabilidad, seguridad y capacidad para mantener sistemas 
+  masivos funcionando durante décadas sin fallos.
+* La gran mayoría de los bancos tradicionales, aseguradoras y sistemas de 
+  gestión empresarial del mundo dependen de Java.
+* Se actualiza cada 6 meses, manteniéndose moderno y competitivo frente a 
+  lenguajes más nuevos.
+
+--------------------------------------------------------------------------------
