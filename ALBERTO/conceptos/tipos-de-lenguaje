@@ -1,0 +1,34 @@
+================================================================================
+GUÍA COMPLETA DE LOS 10 LENGUAJES DE PROGRAMACIÓN MÁS IMPORTANTES
+================================================================================
+
+INTRODUCCIÓN
+Los lenguajes de programación son las herramientas que permiten a los humanos 
+dar instrucciones a las computadoras. A lo largo de las décadas han surgido 
+cientos de ellos, pero actualmente un grupo selecto domina la industria 
+tecnológica mundial. A continuación, se detallan los 10 lenguajes más 
+relevantes, su historia, su enfoque principal y su impacto actual.
+
+--------------------------------------------------------------------------------
+1. C
+--------------------------------------------------------------------------------
+- Año de creación: 1972
+- Creador: Dennis Ritchie (Laboratorios Bell)
+- Nivel de abstracción: Bajo / Medio nivel
+- Forma de ejecución: Compilado
+- Popularidad actual: Muy alta en sistemas embebidos y hardware (Top 5 histórico)
+
+¿A qué se inclina más?
+Se especializa en el desarrollo de sistemas operativos, controladores de 
+hardware (drivers), sistemas embebidos (electrodomésticos, autos, sensores) 
+y software donde cada byte de memoria cuenta.
+
+Datos muy relevantes:
+* Es considerado el "padre" de la programación moderna.
+* Los núcleos de Windows, Linux y macOS están escritos en gran parte en C.
+* La mayoría de los lenguajes modernos (como C++, Java, C#, Python y Go) 
+  tomaron su sintaxis o fueron construidos originalmente usando C.
+* Ofrece acceso directo a la memoria física mediante punteros, lo que le da 
+  una velocidad insuperable, aunque exige mucha disciplina al programador.
+
+--------------------------------------------------------------------------------
