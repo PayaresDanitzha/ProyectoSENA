@@ -2,7 +2,7 @@ numeromes = int(input("escriba un numero del 1 al 12: "))
 if numeromes <= 0:
     print("E R R O R, numero no valido ingrese un numero del 1 al 12")
 if numeromes == 1:
-    prin("el mes es enero")
+    print("el mes es enero")
 elif numeromes == 2:
     print("el mes es febrero")
 elif numeromes == 3:
