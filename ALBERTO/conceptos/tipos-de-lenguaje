@@ -102,3 +102,27 @@ Datos muy relevantes:
   lenguajes más nuevos.
 
 --------------------------------------------------------------------------------
+5. JAVASCRIPT
+--------------------------------------------------------------------------------
+- Año de creación: 1995
+- Creador: Brendan Eich (Netscape)
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Interpretado / Compilación Just-In-Time (JIT)
+- Popularidad actual: #1 en uso diario entre desarrolladores web
+
+¿A qué se inclina más?
+Es el rey indiscutible del desarrollo web. Sirve tanto para el frontend 
+(todo lo visual e interactivo en el navegador) como para el backend 
+(servidores usando entornos como Node.js).
+
+Datos muy relevantes:
+* Fue diseñado originalmente en tan solo 10 días para dar interactividad 
+  básica a las páginas web de los años 90.
+* Es el único lenguaje de programación que todos los navegadores web 
+  (Chrome, Safari, Firefox, Edge) entienden de forma nativa.
+* Gracias a Node.js, salió del navegador y hoy permite crear servidores, 
+  aplicaciones de escritorio (como Visual Studio Code o Discord) y apps móviles.
+* No tiene ninguna relación directa con Java; su nombre fue una estrategia 
+  de marketing de la época.
+
+--------------------------------------------------------------------------------
