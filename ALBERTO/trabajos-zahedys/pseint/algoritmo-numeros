@@ -13,3 +13,10 @@ Algoritmo Ejercicio_2
         FinMientras
         vector[j+1] = num
     FinPara
+    Escribir ""
+    Escribir "Contenido del vector ordenado para verificación:"
+    Para i = 1 Hasta N Con Paso 1 Hacer
+        Escribir vector[i], " " Sin Saltar
+    FinPara
+    Escribir "" 
+    Escribir ""
