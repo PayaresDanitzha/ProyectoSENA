@@ -126,3 +126,27 @@ Datos muy relevantes:
   de marketing de la época.
 
 --------------------------------------------------------------------------------
+6. C# (C-SHARP)
+--------------------------------------------------------------------------------
+- Año de creación: 2001
+- Creador: Anders Hejlsberg (Microsoft)
+- Nivel de abstracción: Alto nivel
+- Forma de ejecución: Compilado a lenguaje intermedio (.NET CLR)
+- Popularidad actual: Muy alta en entornos empresariales y videojuegos (Top 5)
+
+¿A qué se inclina más?
+Se inclina hacia el desarrollo empresarial en el ecosistema Microsoft, 
+aplicaciones de escritorio en Windows, servicios web con ASP.NET y 
+desarrollo de videojuegos mediante el motor Unity.
+
+Datos muy relevantes:
+* Nació como la respuesta moderna de Microsoft a Java, evolucionando hasta 
+  convertirse en un lenguaje multiplataforma muy versátil.
+* Es el lenguaje principal de Unity, uno de los motores de videojuegos más 
+  utilizados del mundo para juegos móviles, PC y realidad virtual.
+* Hoy en día es de código abierto y funciona perfectamente tanto en Windows 
+  como en Linux y macOS.
+* Destaca por contar con herramientas de desarrollo de primer nivel como 
+  Visual Studio.
+
+--------------------------------------------------------------------------------
